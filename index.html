@@ -42,7 +42,7 @@
   <section class="overview wrap" id="benchmark" aria-labelledby="overview-title">
     <h2 id="overview-title" class="standalone-title">Benchmark overview</h2>
     <figure class="figure-shell overview-figure">
-      <button class="zoomable" data-image="assets/images/overview.webp" data-caption="MoI-Bench overview: mobile needs, structured evaluation, and model improvement." aria-label="Enlarge the benchmark overview"><img src="assets/images/overview.webp" alt="MoI-Bench overview with task examples, an Operation × Target × Criteria cube, and the Quality–Deployability map." fetchpriority="high" width="2638" height="1108"></button>
+      <button class="zoomable" data-image="assets/images/overview.webp" data-caption="MoI-Bench overview: mobile needs, structured evaluation, and model improvement." aria-label="Enlarge the benchmark overview"><img src="assets/images/overview.webp" alt="MoI-Bench overview with mobile task examples, an Operation × Target × Criteria cube, and model improvement directions." fetchpriority="high" width="3000" height="912"></button>
     </figure>
     <div class="stats" aria-label="Benchmark statistics"><div><strong>1,150</strong><span>samples</span></div><div><strong>64</strong><span>subtasks</span></div><div><strong>16 × 8</strong><span>operations × targets</span></div><div><strong>8</strong><span>evaluation criteria</span></div></div>
     <div class="intro-copy"><h2>Beyond a single score.</h2><p>MoI-Bench organizes everyday image requests by <em>what to change</em> and <em>what to change it on</em>. MoI-Eval assesses task-specific quality, while mobile measurements show which capabilities fit on a device.</p></div>
@@ -71,14 +71,32 @@
 
   <section class="section wrap" id="results" aria-labelledby="results-title">
     <div class="section-heading"><div><h2 id="results-title">Capability analysis</h2></div></div>
-    <figure class="figure-shell"><button class="zoomable" data-image="assets/images/capabilities.webp" data-caption="Capability profiles scored by GPT-4o. Radial scales differ across subplots." aria-label="Enlarge capability radar charts"><img src="assets/images/capabilities.webp" alt="Radar charts compare models across operations, targets, and evaluation criteria." loading="lazy" width="3904" height="1399"></button></figure>
+    <figure class="figure-shell"><button class="zoomable" data-image="assets/images/capabilities.webp" data-caption="Capability profiles scored by GPT-4o. Radial scales differ across subplots." aria-label="Enlarge capability radar charts"><img src="assets/images/capabilities.webp" alt="Radar charts compare models across operations, targets, and evaluation criteria." loading="lazy" width="3514" height="1260"></button></figure>
     <div class="subheading"><h2 id="operation-target-title">Operation × Target</h2></div>
     <figure class="figure-shell"><button class="zoomable" data-image="assets/images/heatmap.webp" data-caption="Operation × Target quality for DreamLite, Ovis-U1-3B, and FLUX.2 [klein] 4B. Unsupported tasks score zero." aria-label="Enlarge operation by target heatmaps"><img src="assets/images/heatmap.webp" alt="Operation by target heatmaps for DreamLite, Ovis-U1-3B, and FLUX.2 klein 4B, showing task-specific scores and unsupported input configurations." loading="lazy" width="3000" height="656"></button></figure>
   </section>
 
-  <section class="section deployment-section" id="deployment" aria-labelledby="deployment-title">
-    <div class="wrap"><div class="section-heading"><div><h2 id="deployment-title">Quality &amp; deployability</h2></div></div>
-    <figure class="figure-shell"><button class="zoomable" data-image="assets/images/quality-deployability.webp" data-caption="GPT-4o reference quality and iPhone 17 Pro deployment results. Quality is evaluated using reference implementations." aria-label="Enlarge quality and deployability plots"><img src="assets/images/quality-deployability.webp" alt="Quality versus iOS latency and a four by four quality–deployability tier map." loading="lazy" width="3000" height="1364"></button></figure>
+  <section class="section quality-section" id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="section-heading"><h2 id="quality-title">Overall quality</h2></div>
+      <div class="quality-table-scroll" role="region" aria-label="Overall quality and task coverage" tabindex="0">
+        <table class="quality-table">
+          <thead><tr><th scope="col" rowspan="2">Model</th><th scope="colgroup" colspan="3">GPT-4o</th><th scope="colgroup" colspan="3">Gemini 3.1 Pro</th><th scope="col" rowspan="2">Q-tier</th></tr>
+          <tr><th scope="col">Q</th><th scope="col">C<sub>0.6</sub></th><th scope="col">min G<sub>k</sub></th><th scope="col">Q</th><th scope="col">C<sub>0.6</sub></th><th scope="col">min G<sub>k</sub></th></tr></thead>
+          <tbody><tr><th scope="row">GPT Image 2</th><td>0.97</td><td>1.00</td><td>0.97</td><td>0.96</td><td>1.00</td><td>0.96</td><td>Q4</td></tr>
+<tr><th scope="row">Seedream 5.0 Pro</th><td>0.95</td><td>1.00</td><td>0.95</td><td>0.93</td><td>1.00</td><td>0.93</td><td>Q4</td></tr>
+<tr><th scope="row">LongCat-Image-Edit</th><td>0.67</td><td>0.67</td><td>0.85</td><td>0.63</td><td>0.61</td><td>0.82</td><td>Q2</td></tr>
+<tr><th scope="row">FLUX.2 [klein] 4B</th><td>0.83</td><td>0.91</td><td>0.82</td><td>0.79</td><td>0.78</td><td>0.79</td><td>Q3</td></tr>
+<tr><th scope="row">OmniGen2</th><td>0.62</td><td>0.55</td><td>0.66</td><td>0.54</td><td>0.42</td><td>0.62</td><td>Q2</td></tr>
+<tr><th scope="row">Lance-3B</th><td>0.67</td><td>0.67</td><td>0.75</td><td>0.60</td><td>0.58</td><td>0.70</td><td>Q2</td></tr>
+<tr><th scope="row">DeepGen 1.0</th><td>0.66</td><td>0.61</td><td>0.78</td><td>0.57</td><td>0.50</td><td>0.58</td><td>Q2</td></tr>
+<tr><th scope="row">Ovis-U1-3B</th><td>0.66</td><td>0.59</td><td>0.75</td><td>0.54</td><td>0.45</td><td>0.57</td><td>Q2</td></tr>
+<tr><th scope="row">SANA-600M</th><td>0.10</td><td>0.11</td><td>0.00</td><td>0.10</td><td>0.11</td><td>0.00</td><td>Q1</td></tr>
+<tr><th scope="row">DreamLite</th><td>0.62</td><td>0.64</td><td>0.70</td><td>0.52</td><td>0.56</td><td>0.57</td><td>Q2</td></tr>
+<tr><th scope="row">Mobile-O-0.5B</th><td>0.15</td><td>0.11</td><td>0.07</td><td>0.13</td><td>0.09</td><td>0.05</td><td>Q1</td></tr></tbody>
+        </table>
+      </div>
+      <p class="quality-note">Q: overall quality · C<sub>0.6</sub>: task coverage · min G<sub>k</sub>: minimum IF, VQ or DP score.</p>
     </div>
   </section>
 

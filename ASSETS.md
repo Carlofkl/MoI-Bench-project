@@ -23,3 +23,5 @@ Supplement examples updated from `_ArXiv__MI_Bench (1).pdf` (39 pages), Figures 
 Website renamed to MoI-Bench / MoI-Eval. The downloadable PDF filename is MoI-Bench.pdf; its manuscript contents remain the supplied version pending a renamed manuscript.
 
 Sample 13 uses `13.svg`, which embeds the original WebP and corrects only the heading to Local (Addition); the input, outputs and instruction remain unchanged.
+
+2026-11-30 update: overview.webp is Figure 1 from `_ICML27_MoI_Bench (2).pdf`, page 2. capabilities.webp is rendered from the updated `Desktop/ICML2027 MoI-Bench/pdf/capability_radars.pdf` (2026-11-26); its DreamLite and Ovis-U1 criterion values match manuscript Table 4. Overall quality is presented as an HTML table transcribed from manuscript Table 2. The old deployment/tier figure is no longer displayed.
