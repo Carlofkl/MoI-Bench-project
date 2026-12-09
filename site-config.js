@@ -2,14 +2,11 @@
 window.MOI_BENCH_CONFIG = {
   github: "https://github.com/Carlofkl/MoI-Bench",
   paper: "https://arxiv.org/pdf/2610.37599v1",
-  // Citation metadata verified against the arXiv record.
-  bibtex: `@misc{feng2026moibench,
-  title={{MoI-Bench}: A Benchmark for Image Generation and Editing on Mobile Devices},
-  author={Kailai Feng and Haoxiang Rao and Yuxiang Wei and Bo Chen and Junsong Li and Yang Pan and Chengkun Cai and Jagmohan Chauhan},
-  year={2026},
-  eprint={2610.37599},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2610.37599}
+  // Citation supplied by the authors.
+  bibtex: `@article{feng2026moi,
+  title={MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices},
+  author={Feng, Kailai and Rao, Haoxiang and Wei, Yuxiang and Chen, Bo and Li, Junsong and Pan, Yang and Cai, Chengkun and Chauhan, Jagmohan},
+  journal={arXiv preprint arXiv:2610.37599},
+  year={2026}
 }`
 };
